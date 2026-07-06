@@ -3,14 +3,19 @@
     padding: 0px;
     font-family: "Open Sans", sans-serif;
 }
+img{
+    max-width: 100%;
+}
 header{
       background-color: antiquewhite;
+}
+.container{
+    max-width: 1400px;
+    margin: auto;
 }
 nav{
     display: flex;
     justify-content: space-between;
-    max-width: 1400px;
-    margin: auto;
     padding: 15px 0;
     
 }
@@ -39,4 +44,40 @@ ul li a{
     font-weight: bold;
     font-size: 22px;
     border: none;
+    cursor: pointer;
+}
+.outline-button{
+    background-color: white;
+    padding: 10px 8px;
+    border-radius: 5px;
+    color: #fd6e0aFF;
+    font-weight: bold;
+    font-size: 22px;
+    border: 1px solid #fd6e0aFF;
+    cursor: pointer;
+}
+/* hero section */
+.hero-parent-root{
+  
+    background-color: rgb(233, 232, 232);
+}
+.hero-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: antiquewhite; */
+
+}
+
+.hero-left-p1{
+    font-size: 30px;
+    font-weight: 600;
+}
+.hero-left h1{
+    font-weight: bold;
+    font-size: 50px;
+    margin-bottom: 12px;
+}
+.hero-left-btn-parent{
+    margin-top: 10px;
 }
